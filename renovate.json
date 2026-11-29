@@ -3,7 +3,7 @@
   "extends": ["local>lab/renovate-config"],
   "packageRules": [
     {
-      "matchPackageNames": ["git.mwdle.com/lab/jenkins-agent"],
+      "matchPackageNames": ["git.mikewad.com/lab/jenkins-agent"],
       "matchUpdateTypes": ["digest"],
       "automerge": true,
       "automergeType": "pr"
