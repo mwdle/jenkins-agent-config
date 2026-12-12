@@ -1,5 +1,5 @@
 [Container]
-Image=git.mikewad.com/lab/jenkins-agent:latest@sha256:61b12d5aa37e2ba29ad75351db3ed891a5e8e8ad3b5ee30dc2178b4fef53026e
+Image=git.mikewad.com/lab/jenkins-agent:latest@sha256:1a583e66bb4611be27ee72286f15505e1d71209bcdacebb2cb31683f77ffd8c3
 ContainerName=jenkins-agent
 
 AddHost=jenkins.mikewad.com:host-gateway
